@@ -6,4 +6,4 @@ Welcome to adam-p's pubwiki! If you want to add some info, that's great, but ple
 
 ## Miscellaneous
 
-[Children: articles, podcasts, etc.](wiki/Children)
+[Parenting: articles, podcasts, etc.](wiki/Parenting)
