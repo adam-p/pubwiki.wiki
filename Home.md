@@ -1,3 +1,3 @@
 Welcome to adam-p's pubwiki!
 
-Sublime Text
+[Sublime Text](wiki/Sublime-Text)
