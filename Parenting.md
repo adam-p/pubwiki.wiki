@@ -3,6 +3,9 @@
 Some financial economics, but also behavioural, using incentives to mind-control kids, etc.
 
 ### Podcasts
+
+[Paul Tough on How Children Succeed](http://www.econtalk.org/archives/2012/09/paul_tough_on_h.html)
+
 [Freakonomics: The Economist’s Guide to Parenting](http://www.freakonomics.com/2011/08/17/new-freakonomics-radio-podcast-the-economists-guide-to-parenting/)
 
 [EconTalk: Caplan on Parenting](http://www.econtalk.org/archives/2011/05/caplan_on_paren.html)
