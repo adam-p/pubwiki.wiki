@@ -1,3 +1,3 @@
 Test image:
 
-![alt text](img/find-com.fig)
+![alt text](https://github.com/adam-p/pubwiki/raw/master/img/find-com.gif)
