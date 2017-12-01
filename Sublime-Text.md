@@ -5,3 +5,11 @@
 [Custom Sublime Text Build Systems For Popular Tools And Languages](http://addyosmani.com/blog/custom-sublime-text-build-systems-for-popular-tools-and-languages/)
 
 #hashtest
+
+!exclaim
+
+?question
+
+&ampersand
+
+*asterisk
