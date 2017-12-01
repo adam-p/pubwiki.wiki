@@ -2,7 +2,6 @@ Welcome to adam-p's pubwiki! If you want to add some info, that's great, but ple
 
 ## Code stuff
 
-[Sublime Text](wiki/Sublime-Text)
 
 ## Miscellaneous
 
